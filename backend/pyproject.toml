@@ -9,5 +9,8 @@ description = "AgentEval 后端服务"
 requires-python = ">=3.9"
 dependencies = []
 
+[project.scripts]
+agenteval-api = "agenteval.api:main"
+
 [tool.setuptools.packages.find]
 where = ["src"]
